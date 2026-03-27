@@ -1,0 +1,35 @@
+2026-03-27 23:49:43 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'tif': 'GTC', 'func': <function cmd_place at 0x000001B39F592660>}
+2026-03-27 23:49:43 | INFO     | trading_bot.cli | cmd_place:151 | Validated inputs: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-03-27 23:49:43 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:02:48 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'tif': 'GTC', 'func': <function cmd_place at 0x0000029C28602660>}
+2026-03-28 00:02:48 | INFO     | trading_bot.cli | cmd_place:151 | Validated inputs: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-03-28 00:02:48 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:03:39 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'tif': 'GTC', 'func': <function cmd_place at 0x00000211900D2660>}
+2026-03-28 00:03:39 | INFO     | trading_bot.cli | cmd_place:151 | Validated inputs: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-03-28 00:03:39 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:04:45 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'tif': 'GTC', 'func': <function cmd_place at 0x000001D7862E2660>}
+2026-03-28 00:04:45 | INFO     | trading_bot.cli | cmd_place:151 | Validated inputs: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-03-28 00:04:45 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:05:32 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'ping', 'func': <function cmd_ping at 0x000001F4DFC35C60>}
+2026-03-28 00:05:32 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:06:37 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'ping', 'func': <function cmd_ping at 0x000001C6AB125C60>}
+2026-03-28 00:06:37 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:09:57 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'ping', 'func': <function cmd_ping at 0x000001A0BCA45C60>}
+2026-03-28 00:09:57 | ERROR    | trading_bot.cli | get_client:66 | BINANCE_API_KEY or BINANCE_API_SECRET not set.
+2026-03-28 00:11:30 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'ping', 'func': <function cmd_ping at 0x000002046C275C60>}
+2026-03-28 00:11:30 | DEBUG    | trading_bot.client | __init__:70 | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-03-28 00:11:30 | DEBUG    | trading_bot.client | _request:111 | REQUEST GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-03-28 00:11:32 | DEBUG    | trading_bot.client | _request:123 | RESPONSE GET https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-03-28 00:11:32 | INFO     | trading_bot.client | ping:159 | Ping successful — testnet is reachable.
+2026-03-28 00:11:56 | DEBUG    | trading_bot.cli | main:306 | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'tif': 'GTC', 'func': <function cmd_place at 0x000001A204BD2660>}
+2026-03-28 00:11:56 | INFO     | trading_bot.cli | cmd_place:151 | Validated inputs: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-03-28 00:11:56 | DEBUG    | trading_bot.client | __init__:70 | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-03-28 00:11:56 | DEBUG    | trading_bot.client | _request:111 | REQUEST GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-03-28 00:11:57 | DEBUG    | trading_bot.client | _request:123 | RESPONSE GET https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-03-28 00:11:57 | INFO     | trading_bot.client | ping:159 | Ping successful — testnet is reachable.
+2026-03-28 00:11:57 | INFO     | trading_bot.orders | place_market_order:87 | Submitting MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 00:11:57 | INFO     | trading_bot.client | place_order:192 | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-03-28 00:11:57 | DEBUG    | trading_bot.client | _request:111 | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774636917623, 'signature': '885335fde8fb2c3f9ef5bf1d166d76039e52289b95dd4634f329142019524bed'}
+2026-03-28 00:11:57 | DEBUG    | trading_bot.client | _request:123 | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order | status=401 | body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-28 00:11:57 | ERROR    | trading_bot.client | _request:146 | API error: Binance API error -2015: Invalid API-key, IP, or permissions for action
+2026-03-28 00:11:57 | ERROR    | trading_bot.cli | cmd_place:174 | Order failed — API error: Binance API error -2015: Invalid API-key, IP, or permissions for action
